@@ -1,3 +1,3 @@
 Below is a visual representation of Programazon's database design 
 
-![Alt Text](https://i.imgur.com/a1FBTou.png)
+![db](https://github.com/cathalpaz/programazon/assets/124412635/4d69380e-d143-48f8-8205-c5608d6161b3)
