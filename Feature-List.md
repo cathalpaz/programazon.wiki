@@ -30,3 +30,6 @@ Programazon, inspired by Amazon.
 ## 5. Purchases
 - Users should be able to purchase items in their cart.
 - Users should be able to view their past purchases.
+
+## 6. Search
+- Users can search for products based on name or category.
