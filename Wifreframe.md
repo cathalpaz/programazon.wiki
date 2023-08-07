@@ -24,3 +24,8 @@
 ## Edit/Delete review buttons
 ![edit delete review](https://github.com/cathalpaz/programazon/assets/124412635/51fe8e1c-88df-4310-b54f-acce52778948)
 
+## Add product form
+![add product form](https://github.com/cathalpaz/programazon/assets/124412635/328e7632-fb4c-4852-b0dc-884421e93bc5)
+
+## Edit / Delete your products
+![Screenshot 2023-08-07 193352](https://github.com/cathalpaz/programazon/assets/124412635/77aa7d65-0229-4a41-b608-abe3f5fa1be2)
